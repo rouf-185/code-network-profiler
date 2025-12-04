@@ -1,0 +1,98 @@
+CENTRALITY DRIFT ANALYSIS
+============================================================
+
+JDK 1.7 Statistics:
+  Average Betweenness: 0.000266
+  Average Eigenvector: 0.004763
+  Average Katz Status Index: 0.845861
+  Average Clustering Coefficient: 0.347192
+  Average PageRank: 0.000041
+  Max Betweenness: 0.081172
+  Max Eigenvector: 0.044765
+  Max Katz Status Index: 1.000000
+  Max Clustering Coefficient: 1.000000
+  Max PageRank: 0.004922
+
+JDK 1.8 Statistics:
+  Average Betweenness: 0.000251
+  Average Eigenvector: 0.004661
+  Average Katz Status Index: 0.837280
+  Average Clustering Coefficient: 0.336980
+  Average PageRank: 0.000042
+  Max Betweenness: 0.089909
+  Max Eigenvector: 0.045509
+  Max Katz Status Index: 1.000000
+  Max Clustering Coefficient: 1.000000
+  Max PageRank: 0.006689
+
+Centrality Drift (JDK 1.7 → JDK 1.8):
+  Average Betweenness Change: -0.000016
+  Average Eigenvector Change: -0.000102
+  Average Katz Status Index Change: -0.008581
+  Average Clustering Coefficient Change: -0.010212
+  Average PageRank Change: +0.000001
+
+Top 10 Nodes with Largest Betweenness Increase:
+                           classname  betweenness_change
+                 java.io.IOException            0.089909
+                  java.util.Iterator            0.046097
+                    java.util.Vector            0.040666
+                      java.util.List            0.038430
+com.sun.java.swing.plaf.gtk.Metacity            0.036271
+                       java.util.Map            0.030476
+                   java.util.HashMap            0.030105
+          java.util.prefs.XmlSupport            0.030018
+                   java.util.Scanner            0.028003
+                    java.util.Locale            0.027439
+
+Top 10 Nodes with Largest Eigenvector Increase:
+                                classname  eigenvector_change
+  javax.swing.plaf.synth.SynthLookAndFeel            0.045509
+javax.swing.plaf.basic.BasicFileChooserUI            0.045251
+       javax.swing.plaf.basic.BasicTextUI            0.045251
+       javax.swing.plaf.metal.MetalTreeUI            0.045247
+      javax.swing.text.html.HTMLEditorKit            0.045130
+javax.swing.plaf.metal.MetalFileChooserUI            0.045117
+           javax.swing.text.html.FormView            0.045075
+          javax.swing.text.html.FrameView            0.045075
+     javax.swing.text.html.AccessibleHTML            0.045062
+        javax.swing.text.html.CommentView            0.045018
+
+Top 10 Nodes with Largest Katz Status Index Increase:
+                                classname  katz_change
+  javax.swing.plaf.synth.SynthLookAndFeel     1.000000
+     com.sun.java.swing.plaf.gtk.Metacity     0.995218
+           javax.swing.text.html.FormView     0.976413
+          javax.swing.text.html.FrameView     0.976413
+javax.swing.plaf.basic.BasicFileChooserUI     0.974271
+       javax.swing.plaf.basic.BasicTextUI     0.974271
+       javax.swing.plaf.metal.MetalTreeUI     0.974188
+      javax.swing.text.html.HTMLEditorKit     0.972048
+     com.sun.java.swing.plaf.gtk.GTKStyle     0.970655
+    javax.swing.plaf.basic.BasicSpinnerUI     0.970282
+
+Top 10 Nodes with Largest Clustering Coefficient Increase:
+                                             classname  clustering_change
+     com.sun.corba.se.spi.legacy.connection.Connection                1.0
+    com.sun.corba.se.spi.legacy.interceptor.IORInfoExt                1.0
+com.sun.corba.se.spi.legacy.interceptor.ORBInitInfoExt                1.0
+com.sun.corba.se.spi.legacy.interceptor.RequestInfoExt                1.0
+     com.sun.corba.se.spi.orbutil.threadpool.WorkQueue                1.0
+    com.sun.corba.se.spi.transport.ReadTimeoutsFactory                1.0
+                com.sun.imageio.plugins.common.BitFile                1.0
+           com.sun.java_cup.internal.runtime.lr_parser                1.0
+ com.sun.java_cup.internal.runtime.virtual_parse_stack                1.0
+                 com.sun.jmx.remote.internal.Unmarshal                1.0
+
+Top 10 Nodes with Largest PageRank Increase:
+                       classname  pagerank_change
+               java.util.Objects         0.006689
+     java.util.function.Supplier         0.005986
+             java.io.IOException         0.004721
+            java.io.Serializable         0.003742
+java.util.function.UnaryOperator         0.003134
+                  java.util.List         0.002594
+     java.util.function.Consumer         0.002485
+                java.util.Locale         0.002310
+    java.util.ListResourceBundle         0.001935
+         java.util.EventListener         0.001853

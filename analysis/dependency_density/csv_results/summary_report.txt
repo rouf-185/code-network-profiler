@@ -1,0 +1,50 @@
+DEPENDENCY DENSITY EVOLUTION ANALYSIS
+============================================================
+
+JDK 1.7 Statistics:
+  Nodes: 7,436
+  Edges: 694,836
+  Average Out-Degree: 93.44
+  Average In-Degree: 93.44
+  Max Out-Degree: 2510
+  Max In-Degree: 1008
+
+JDK 1.8 Statistics:
+  Nodes: 7,704
+  Edges: 706,404
+  Average Out-Degree: 91.69
+  Average In-Degree: 91.69
+  Max Out-Degree: 2616
+  Max In-Degree: 1026
+
+Evolution (JDK 1.7 → JDK 1.8):
+  Node Growth: +268 (3.60%)
+  Edge Growth: +11,568 (1.66%)
+  Avg Out-Degree Change: -1.75 (-1.87%)
+  Avg In-Degree Change: -1.75 (-1.87%)
+
+Top 10 Hub Files by In-Degree (JDK 1.8):
+ idx                                          classname  in_degree
+3712                                java.io.IOException       1026
+6183                   javax.swing.plaf.basic.BasicHTML        676
+6208            javax.swing.plaf.basic.BasicSplitPaneUI        675
+6207       javax.swing.plaf.basic.BasicSplitPaneDivider        675
+6166                javax.swing.plaf.basic.BasicBorders        674
+6213            javax.swing.plaf.basic.BasicTextFieldUI        674
+6205               javax.swing.plaf.basic.BasicSliderUI        674
+6204            javax.swing.plaf.basic.BasicSeparatorUI        674
+6185 javax.swing.plaf.basic.BasicInternalFrameTitlePane        674
+6192                 javax.swing.plaf.basic.BasicMenuUI        673
+
+Top 10 Hub Files by Out-Degree (JDK 1.8):
+ idx                                            classname  out_degree
+6263           javax.swing.plaf.metal.MetalToggleButtonUI        2616
+6430              javax.swing.plaf.synth.SynthLookAndFeel        2338
+6215                   javax.swing.plaf.basic.BasicTextUI        2198
+6206                javax.swing.plaf.basic.BasicSpinnerUI        2146
+ 932                 com.sun.java.swing.plaf.gtk.Metacity        2134
+6266                   javax.swing.plaf.metal.MetalTreeUI        2133
+ 930                 com.sun.java.swing.plaf.gtk.GTKStyle        2087
+6180            javax.swing.plaf.basic.BasicFileChooserUI        2079
+1006 com.sun.java.swing.plaf.windows.WindowsFileChooserUI        2078
+6239            javax.swing.plaf.metal.MetalFileChooserUI        2067
